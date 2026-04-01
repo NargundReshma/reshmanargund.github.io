@@ -95,6 +95,7 @@
       <button class="inquiry-btn">Data Science & Strategy Consulting</button>
     </div>
     <form class="form" action="https://formspree.io/f/mbdpkkvg" method="POST">
+      <input type="hidden" name="Inquiry Type" id="inquiry-type-hidden" value="Research & Academic Collaboration">
       <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;">
         <div class="form-group">
           <label>First Name</label>
@@ -128,10 +129,22 @@
 </footer>
 
 <script>
-  document.querySelectorAll('.inquiry-btn').forEach(btn => {
-    btn.addEventListener('click', () => {
-      document.querySelectorAll('.inquiry-btn').forEach(b => b.classList.remove('selected'));
-      btn.classList.add('selected');
+  const buttons = document.querySelectorAll('.inquiry-btn');
+  const hiddenInput = document.getElementById('inquiry-type-hidden');
+
+  buttons.forEach(button => {
+    button.addEventListener('click', (e) => {
+      // Prevent the button from trying to submit the form prematurely
+      e.preventDefault(); 
+      
+      // Remove 'selected' style from all buttons
+      buttons.forEach(btn => btn.classList.remove('selected'));
+      
+      // Add 'selected' style to the clicked button
+      button.classList.add('selected');
+      
+      // Update the hidden input value so Formspree sees it
+      hiddenInput.value = button.innerText;
     });
   });
 </script>
