@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Resources — Reshma Nargund</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root { --sage:#4a6741;--sage-light:#7a9e76;--sage-pale:#e8f0e6;--soil:#6b4f3a;--cream:#f7f4ee;--dark:#1e2419;--text:#2d3328;--muted:#6b7560; }
+  * { margin:0;padding:0;box-sizing:border-box; }
+  body { font-family:'DM Sans',sans-serif;background:var(--cream);color:var(--text); }
+  nav { position:fixed;top:0;width:100%;z-index:100;padding:1.25rem 4rem;display:flex;justify-content:space-between;align-items:center;background:rgba(247,244,238,0.92);backdrop-filter:blur(8px);border-bottom:1px solid rgba(74,103,65,0.12); }
+  .nav-logo { font-family:'Cormorant Garamond',serif;font-size:1.2rem;font-weight:500;color:var(--sage);text-decoration:none; }
+  .nav-links { display:flex;gap:2.5rem;list-style:none; }
+  .nav-links a { text-decoration:none;font-size:0.85rem;color:var(--muted);letter-spacing:0.05em;text-transform:uppercase;font-weight:500;transition:color 0.2s; }
+  .nav-links a:hover,.nav-links a.active { color:var(--sage); }
+  .page-hero { padding:10rem 4rem 5rem;background:white;border-bottom:1px solid rgba(74,103,65,0.1); }
+  .page-label { font-size:0.72rem;text-transform:uppercase;letter-spacing:0.12em;color:var(--sage);font-weight:500;margin-bottom:1rem; }
+  .page-title { font-family:'Cormorant Garamond',serif;font-size:3.5rem;font-weight:400;color:var(--dark);line-height:1.1;max-width:600px; }
+  .page-sub { font-size:1rem;color:var(--muted);margin-top:1.25rem;max-width:520px;line-height:1.75; }
+  .filter-bar { padding:2rem 4rem;background:white;border-bottom:1px solid rgba(74,103,65,0.08);display:flex;gap:0.75rem;flex-wrap:wrap; }
+  .filter-btn { padding:0.5rem 1.25rem;border-radius:2rem;border:1.5px solid rgba(74,103,65,0.2);background:transparent;font-family:'DM Sans',sans-serif;font-size:0.82rem;color:var(--muted);cursor:pointer;transition:all 0.2s;font-weight:500; }
+  .filter-btn.active,.filter-btn:hover { background:var(--sage);border-color:var(--sage);color:white; }
+  .resources-grid { padding:4rem;display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem; }
+  .res-card { background:white;border-radius:1rem;padding:2rem;border:1px solid rgba(74,103,65,0.1);display:flex;flex-direction:column;gap:1rem;transition:transform 0.2s,box-shadow 0.2s; }
+  .res-card:hover { transform:translateY(-3px);box-shadow:0 12px 32px rgba(74,103,65,0.1); }
+  .res-header { display:flex;justify-content:space-between;align-items:start; }
+  .res-type { font-size:0.7rem;text-transform:uppercase;letter-spacing:0.1em;color:var(--sage);background:var(--sage-pale);padding:0.3rem 0.75rem;border-radius:2rem;font-weight:500; }
+  .res-level { font-size:0.7rem;text-transform:uppercase;letter-spacing:0.08em;color:var(--muted);padding:0.3rem 0.75rem;border-radius:2rem;border:1px solid rgba(74,103,65,0.15); }
+  .res-card h3 { font-family:'Cormorant Garamond',serif;font-size:1.25rem;font-weight:500;color:var(--dark);line-height:1.3; }
+  .res-card p { font-size:0.85rem;line-height:1.7;color:var(--muted);flex:1; }
+  .res-link { display:inline-block;font-size:0.82rem;color:var(--sage);font-weight:500;text-decoration:none; }
+  .res-link:hover { text-decoration:underline; }
+  .res-placeholder { font-size:0.82rem;color:var(--muted);font-style:italic; }
+  footer { background:var(--dark);padding:3rem 4rem;display:flex;justify-content:space-between;align-items:center; }
+  footer p { font-size:0.82rem;color:rgba(255,255,255,0.35); }
+  .footer-logo { font-family:'Cormorant Garamond',serif;font-size:1.1rem;color:rgba(255,255,255,0.6); }
+  @media(max-width:900px) { .resources-grid{grid-template-columns:1fr;padding:2rem;} .page-hero,.filter-bar{padding-left:2rem;padding-right:2rem;} .page-hero{padding-top:8rem;} nav{padding:1rem 2rem;} footer{flex-direction:column;gap:1rem;text-align:center;} }
+</style>
+</head>
+<body>
+<nav>
+  <a href="index.html" class="nav-logo">Reshma Nargund</a>
+  <ul class="nav-links">
+    <li><a href="about.html">About</a></li>
+    <li><a href="research.html">Research</a></li>
+    <li><a href="wildflower.html">Wildflower</a></li>
+    <li><a href="resources.html" class="active">Resources</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+</nav>
+
+<div class="page-hero">
+  <div class="page-label">Resources</div>
+  <h1 class="page-title">STEM tools, guides & curriculum</h1>
+  <p class="page-sub">Freely available materials for educators, students, and curious learners — drawing on my research in environmental epigenetics and my teaching experience at Duke and beyond.</p>
+</div>
+
+<div class="filter-bar">
+  <button class="filter-btn active">All</button>
+  <button class="filter-btn">Curriculum</button>
+  <button class="filter-btn">Guides</button>
+  <button class="filter-btn">Data Tools</button>
+  <button class="filter-btn">For Educators</button>
+</div>
+
+<div class="resources-grid">
+  <div class="res-card">
+    <div class="res-header">
+      <span class="res-type">Guide</span>
+      <span class="res-level">General Audience</span>
+    </div>
+    <h3>What Is Epigenetics? A Plain-Language Primer</h3>
+    <p>How does the environment change how our genes behave — without changing the DNA sequence itself? Drawing on my dissertation research, this guide explains epigenetics for curious non-scientists.</p>
+    <span class="res-placeholder">Coming soon</span>
+  </div>
+  <div class="res-card">
+    <div class="res-header">
+      <span class="res-type">Guide</span>
+      <span class="res-level">General Audience</span>
+    </div>
+    <h3>How Climate Affects Pregnancy: What the Science Says</h3>
+    <p>An accessible explainer on the growing evidence linking ambient temperature during pregnancy to birth outcomes and early-life health — grounded in findings from my doctoral research.</p>
+    <span class="res-placeholder">Coming soon</span>
+  </div>
+  <div class="res-card">
+    <div class="res-header">
+      <span class="res-type">Data Tool</span>
+      <span class="res-level">Beginner</span>
+    </div>
+    <h3>R for Environmental Data Science: Starter Scripts</h3>
+    <p>Annotated R scripts for loading, cleaning, and visualizing environmental data. Built for learners with no prior coding experience, inspired by my teaching at Duke's Center for Computational Thinking.</p>
+    <span class="res-placeholder">Coming soon</span>
+  </div>
+  <div class="res-card">
+    <div class="res-header">
+      <span class="res-type">Curriculum</span>
+      <span class="res-level">Grades 9–12</span>
+    </div>
+    <h3>Reading the Epigenome: A High School Unit</h3>
+    <p>A multi-day unit connecting biology, statistics, and environmental health — exploring how scientists study epigenetic change and what it means for communities living near environmental stressors.</p>
+    <span class="res-placeholder">Coming soon</span>
+  </div>
+  <div class="res-card">
+    <div class="res-header">
+      <span class="res-type">For Educators</span>
+      <span class="res-level">Middle & High School</span>
+    </div>
+    <h3>Teaching Data Literacy Through Environmental Science</h3>
+    <p>A teacher's guide for integrating real-world data collection and analysis into existing environmental science units, developed from my experience as Lead TA for Integrating Environmental Science and Policy at Duke.</p>
+    <span class="res-placeholder">Coming soon</span>
+  </div>
+  <div class="res-card">
+    <div class="res-header">
+      <span class="res-type">Guide</span>
+      <span class="res-level">Undergraduate</span>
+    </div>
+    <h3>Getting Started in Environmental Health Research</h3>
+    <p>Practical guidance for students interested in pursuing graduate research in environmental epigenetics or related fields — from building computational skills to finding labs and applying for fellowships.</p>
+    <span class="res-placeholder">Coming soon</span>
+  </div>
+</div>
+
+<footer>
+  <span class="footer-logo">Reshma Nargund</span>
+  <p>© 2026 · Wildflower Data & Learning · Hidden Axes · Duke University</p>
+</footer>
+
+<script>
+  document.querySelectorAll('.filter-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+    });
+  });
+</script>
+</body>
+</html>

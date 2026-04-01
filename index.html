@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reshma Nargund | Environmental Epigenetics & STEM Education</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root { --sage:#4a6741;--sage-light:#7a9e76;--sage-pale:#e8f0e6;--soil:#6b4f3a;--cream:#f7f4ee;--dark:#1e2419;--text:#2d3328;--muted:#6b7560; }
+  * { margin:0;padding:0;box-sizing:border-box; }
+  body { font-family:'DM Sans',sans-serif;background:var(--cream);color:var(--text); }
+  nav { position:fixed;top:0;width:100%;z-index:100;padding:1.25rem 4rem;display:flex;justify-content:space-between;align-items:center;background:rgba(247,244,238,0.92);backdrop-filter:blur(8px);border-bottom:1px solid rgba(74,103,65,0.12); }
+  .nav-logo { font-family:'Cormorant Garamond',serif;font-size:1.2rem;font-weight:500;color:var(--sage);letter-spacing:0.02em;text-decoration:none; }
+  .nav-links { display:flex;gap:2.5rem;list-style:none; }
+  .nav-links a { text-decoration:none;font-size:0.85rem;color:var(--muted);letter-spacing:0.05em;text-transform:uppercase;font-weight:500;transition:color 0.2s; }
+  .nav-links a:hover { color:var(--sage); }
+  .hero { min-height:100vh;display:grid;grid-template-columns:1fr 1fr;padding-top:5rem; }
+  .hero-left { display:flex;flex-direction:column;justify-content:center;padding:6rem 4rem; }
+  .hero-tag { display:inline-block;font-size:0.75rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--sage);font-weight:500;border:1px solid var(--sage-light);padding:0.35rem 0.9rem;border-radius:2rem;margin-bottom:2rem;width:fit-content; }
+  .hero h1 { font-family:'Cormorant Garamond',serif;font-size:4.2rem;font-weight:400;line-height:1.05;color:var(--dark);margin-bottom:1.5rem; }
+  .hero h1 em { font-style:italic;color:var(--sage); }
+  .hero-sub { font-size:1rem;line-height:1.8;color:var(--muted);max-width:420px;margin-bottom:2.5rem; }
+  .hero-btns { display:flex;gap:1rem;flex-wrap:wrap; }
+  .btn-primary { background:var(--sage);color:white;padding:0.85rem 2rem;border-radius:3rem;text-decoration:none;font-size:0.88rem;font-weight:500;transition:background 0.2s; }
+  .btn-primary:hover { background:var(--soil); }
+  .btn-outline { border:1.5px solid var(--sage);color:var(--sage);padding:0.85rem 2rem;border-radius:3rem;text-decoration:none;font-size:0.88rem;font-weight:500;transition:all 0.2s; }
+  .btn-outline:hover { background:var(--sage-pale); }
+  .hero-right { display:flex;align-items:center;justify-content:center;padding:6rem 4rem 6rem 2rem; }
+  .hero-card { background:white;border-radius:1.5rem;padding:2.5rem;width:100%;max-width:380px;border:1px solid rgba(74,103,65,0.12);box-shadow:0 20px 60px rgba(30,36,25,0.08); }
+  .hero-card-label { font-size:0.7rem;text-transform:uppercase;letter-spacing:0.1em;color:var(--muted);margin-bottom:0.5rem; }
+  .hero-card-title { font-family:'Cormorant Garamond',serif;font-size:1.4rem;font-weight:500;color:var(--dark);margin-bottom:1.5rem;line-height:1.3; }
+  .affil { display:flex;align-items:flex-start;gap:0.75rem;padding:0.85rem;background:var(--sage-pale);border-radius:0.75rem;margin-bottom:0.75rem; }
+  .affil-dot { width:8px;height:8px;background:var(--sage);border-radius:50%;flex-shrink:0;margin-top:0.35rem; }
+  .affil-text { font-size:0.85rem;color:var(--text);line-height:1.5; }
+  .affil-text strong { font-weight:500; }
+  .hero-card-divider { border:none;border-top:1px solid rgba(74,103,65,0.1);margin:1.25rem 0; }
+  .hero-card-tags { display:flex;gap:0.5rem;flex-wrap:wrap; }
+  .tag { font-size:0.75rem;padding:0.3rem 0.75rem;background:var(--cream);border-radius:2rem;color:var(--muted);border:1px solid rgba(74,103,65,0.15); }
+  section { padding:6rem 4rem; }
+  .section-label { font-size:0.72rem;text-transform:uppercase;letter-spacing:0.12em;color:var(--sage);font-weight:500;margin-bottom:1rem; }
+  .section-title { font-family:'Cormorant Garamond',serif;font-size:2.8rem;font-weight:400;color:var(--dark);margin-bottom:1.5rem;line-height:1.15; }
+  .about-section { display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center;background:white; }
+  .about-text p { font-size:1rem;line-height:1.85;color:var(--muted);margin-bottom:1.25rem; }
+  .about-stats { display:grid;grid-template-columns:1fr 1fr;gap:1.5rem; }
+  .stat-card { padding:1.75rem;background:var(--cream);border-radius:1rem;border:1px solid rgba(74,103,65,0.1); }
+  .stat-num { font-family:'Cormorant Garamond',serif;font-size:2.5rem;font-weight:500;color:var(--sage);line-height:1;margin-bottom:0.4rem; }
+  .stat-label { font-size:0.82rem;color:var(--muted);line-height:1.4; }
+  .ventures-section { background:var(--cream); }
+  .ventures-grid { display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;margin-top:3rem; }
+  .venture-card { background:white;border-radius:1.25rem;padding:2.5rem;border:1px solid rgba(74,103,65,0.1); }
+  .venture-name { font-family:'Cormorant Garamond',serif;font-size:1.6rem;font-weight:500;color:var(--dark);margin-bottom:0.35rem; }
+  .venture-type { font-size:0.7rem;text-transform:uppercase;letter-spacing:0.1em;color:var(--sage);font-weight:500;margin-bottom:1.25rem;display:block; }
+  .venture-card p { font-size:0.9rem;line-height:1.8;color:var(--muted);margin-bottom:1.5rem; }
+  .venture-link { font-size:0.85rem;color:var(--sage);font-weight:500;text-decoration:none; }
+  .venture-link:hover { text-decoration:underline; }
+  .research-section { background:var(--dark); }
+  .research-section .section-label { color:var(--sage-light); }
+  .research-section .section-title { color:white; }
+  .res-grid { display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin-top:3rem; }
+  .res-card { background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.08);border-radius:1rem;padding:2rem; }
+  .res-card h3 { font-family:'Cormorant Garamond',serif;font-size:1.3rem;font-weight:500;color:white;margin-bottom:0.75rem; }
+  .res-card p { font-size:0.87rem;line-height:1.75;color:rgba(255,255,255,0.5); }
+  footer { background:var(--dark);padding:3rem 4rem;display:flex;justify-content:space-between;align-items:center;border-top:1px solid rgba(255,255,255,0.06); }
+  footer p { font-size:0.82rem;color:rgba(255,255,255,0.35); }
+  .footer-logo { font-family:'Cormorant Garamond',serif;font-size:1.1rem;color:rgba(255,255,255,0.6); }
+  @media(max-width:900px) { nav{padding:1rem 2rem;} .hero,.about-section,.ventures-grid,.res-grid{grid-template-columns:1fr;} .hero-right{display:none;} section{padding:4rem 2rem;} footer{flex-direction:column;gap:1rem;text-align:center;} }
+</style>
+</head>
+<body>
+<nav>
+  <a href="index.html" class="nav-logo">Reshma Nargund</a>
+  <ul class="nav-links">
+    <li><a href="about.html">About</a></li>
+    <li><a href="research.html">Research</a></li>
+    <li><a href="wildflower.html">Wildflower</a></li>
+    <li><a href="resources.html">Resources</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+</nav>
+
+<section class="hero">
+  <div class="hero-left">
+    <div class="hero-tag">PhD · Duke Nicholas School of the Environment · 2025</div>
+    <h1>Where <em>climate</em> writes in the genome</h1>
+    <p class="hero-sub">Computational environmental health scientist studying how prenatal temperature exposure shapes DNA methylation and birth outcomes — and building STEM pathways so the next generation can ask the same questions.</p>
+    <div class="hero-btns">
+      <a href="research.html" class="btn-primary">Explore My Research</a>
+      <a href="wildflower.html" class="btn-outline">Wildflower & Hidden Axes</a>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="hero-card">
+      <div class="hero-card-label">Affiliations & Ventures</div>
+      <div class="hero-card-title">Duke University · Nicholas School of the Environment</div>
+      <div class="affil">
+        <div class="affil-dot"></div>
+        <div class="affil-text"><strong>PhD, Environmental Health</strong> — Duke University, 2025</div>
+      </div>
+      <div class="affil">
+        <div class="affil-dot"></div>
+        <div class="affil-text"><strong>Wildflower Data & Learning LLC</strong> — Founder & Director, STEM Education</div>
+      </div>
+      <div class="affil">
+        <div class="affil-dot"></div>
+        <div class="affil-text"><strong>Hidden Axes</strong> — Data Science Consultancy (DBA)</div>
+      </div>
+      <hr class="hero-card-divider">
+      <div class="hero-card-tags">
+        <span class="tag">Epigenomics</span>
+        <span class="tag">Climate & Health</span>
+        <span class="tag">DLNM</span>
+        <span class="tag">STEM Education</span>
+        <span class="tag">R</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="about-section">
+  <div class="about-text">
+    <div class="section-label">About Me</div>
+    <h2 class="section-title">Scientist, educator, and public health advocate</h2>
+    <p>I am a computational environmental health scientist who earned my PhD from Duke University's Nicholas School of the Environment in 2025, co-advised by Dr. Susan Murphy and Dr. William Pan. My dissertation investigated how ambient temperature during pregnancy shapes both birthweight and genome-wide DNA methylation patterns in newborns.</p>
+    <p>Beyond the lab, I founded Wildflower Data & Learning, an educational initiative making environmental health science accessible to K–12 students, and Hidden Axes, a data science consultancy bringing the same rigorous methods to real-world client problems.</p>
+    <a href="about.html" class="btn-outline" style="margin-top:1rem;display:inline-block;">Full Bio & CV</a>
+  </div>
+  <div class="about-stats">
+    <div class="stat-card">
+      <div class="stat-num">PhD</div>
+      <div class="stat-label">Environmental Health, Duke University, 2025</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-num">800K+</div>
+      <div class="stat-label">CpG sites integrated across genome-wide datasets</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-num">1,291</div>
+      <div class="stat-label">CpG sites significantly linked to prenatal temperature</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-num">2</div>
+      <div class="stat-label">Active ventures: Wildflower Data & Learning + Hidden Axes</div>
+    </div>
+  </div>
+</section>
+
+<section class="ventures-section">
+  <div class="section-label">Beyond the Lab</div>
+  <h2 class="section-title">Two ventures, one mission</h2>
+  <div class="ventures-grid">
+    <div class="venture-card">
+      <div class="venture-name">Wildflower Data & Learning</div>
+      <span class="venture-type">LLC · STEM Education Initiative · Est. October 2025</span>
+      <p>Designing and delivering evidence-based programs that translate genomics, environmental health, and data science into accessible, hands-on learning for K–12 and community audiences. Programs are built with equity at their core, prioritizing communities most impacted by environmental stressors — the same communities my research concerns.</p>
+      <a href="wildflower.html" class="venture-link">Learn more →</a>
+    </div>
+    <div class="venture-card">
+      <div class="venture-name">Hidden Axes</div>
+      <span class="venture-type">DBA · Data Science & Research Consultancy</span>
+      <p>A consultancy bringing doctoral-level data science expertise to organizations and collaborators who need rigorous analysis without a full-time research team. Services include statistical modeling, environmental exposure analysis, distributed lag modeling, epigenomic data interpretation, and translating complex datasets into clear, actionable insights.</p>
+      <a href="contact.html" class="venture-link">Work with me →</a>
+    </div>
+  </div>
+</section>
+
+<section class="research-section">
+  <div class="section-label">Doctoral Research Highlights</div>
+  <h2 class="section-title">Uncovering when temperature matters most in pregnancy</h2>
+  <div class="res-grid">
+    <div class="res-card">
+      <h3>Temperature & Birthweight</h3>
+      <p>A 1°C rise in late pregnancy (gestational weeks 36–40) corresponded to a modest increase in birthweight, with stronger effects in male infants and a pronounced effect among mothers with pre-pregnancy diabetes.</p>
+    </div>
+    <div class="res-card">
+      <h3>Epigenome-Wide Findings</h3>
+      <p>Identified 1,291 CpG sites associated with prenatal temperature at birth, mapping to genes involved in neurodevelopment (SHANK2), immune function (RFTN1), and placental adhesion (ITGA6), with varying windows of sensitivity across gestation.</p>
+    </div>
+    <div class="res-card">
+      <h3>Pathway Enrichment</h3>
+      <p>FGSEA and FORA pathway analyses revealed 24 intersecting KEGG pathways — including cardiomyopathy, neurodevelopmental processes, and endocrine signaling — suggesting prenatal temperature may program lasting health outcomes via epigenetic marks.</p>
+    </div>
+  </div>
+  <div style="margin-top:2.5rem;">
+    <a href="research.html" class="btn-primary">Full Research Overview</a>
+  </div>
+</section>
+
+<footer>
+  <span class="footer-logo">Reshma Nargund</span>
+  <p>© 2026 · Wildflower Data & Learning · Hidden Axes · Duke University</p>
+</footer>
+</body>
+</html>

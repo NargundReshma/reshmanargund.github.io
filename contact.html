@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — Reshma Nargund</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root { --sage:#4a6741;--sage-light:#7a9e76;--sage-pale:#e8f0e6;--soil:#6b4f3a;--cream:#f7f4ee;--dark:#1e2419;--text:#2d3328;--muted:#6b7560; }
+  * { margin:0;padding:0;box-sizing:border-box; }
+  body { font-family:'DM Sans',sans-serif;background:var(--cream);color:var(--text); }
+  nav { position:fixed;top:0;width:100%;z-index:100;padding:1.25rem 4rem;display:flex;justify-content:space-between;align-items:center;background:rgba(247,244,238,0.92);backdrop-filter:blur(8px);border-bottom:1px solid rgba(74,103,65,0.12); }
+  .nav-logo { font-family:'Cormorant Garamond',serif;font-size:1.2rem;font-weight:500;color:var(--sage);text-decoration:none; }
+  .nav-links { display:flex;gap:2.5rem;list-style:none; }
+  .nav-links a { text-decoration:none;font-size:0.85rem;color:var(--muted);letter-spacing:0.05em;text-transform:uppercase;font-weight:500;transition:color 0.2s; }
+  .nav-links a:hover,.nav-links a.active { color:var(--sage); }
+  .contact-wrap { min-height:100vh;display:grid;grid-template-columns:1fr 1fr; }
+  .contact-left { background:var(--dark);padding:10rem 4rem 5rem;display:flex;flex-direction:column;justify-content:center; }
+  .page-label { font-size:0.72rem;text-transform:uppercase;letter-spacing:0.12em;color:var(--sage-light);font-weight:500;margin-bottom:1.25rem; }
+  .page-title { font-family:'Cormorant Garamond',serif;font-size:3rem;font-weight:400;color:white;line-height:1.1;margin-bottom:1.5rem; }
+  .page-sub { font-size:0.95rem;color:rgba(255,255,255,0.5);line-height:1.8;margin-bottom:3rem;max-width:400px; }
+  .contact-methods { display:flex;flex-direction:column;gap:1rem; }
+  .method { display:flex;align-items:center;gap:1rem;padding:1.25rem;border:1px solid rgba(255,255,255,0.08);border-radius:0.75rem;text-decoration:none;transition:background 0.2s; }
+  .method:hover { background:rgba(255,255,255,0.05); }
+  .method-icon { width:40px;height:40px;background:rgba(122,158,118,0.15);border-radius:0.5rem;display:flex;align-items:center;justify-content:center;flex-shrink:0; }
+  .method-icon svg { width:18px;height:18px;stroke:var(--sage-light);fill:none;stroke-width:1.5; }
+  .method-label { font-size:0.7rem;text-transform:uppercase;letter-spacing:0.1em;color:rgba(255,255,255,0.4);margin-bottom:0.2rem; }
+  .method-value { font-size:0.9rem;color:rgba(255,255,255,0.8); }
+  .contact-right { background:white;padding:10rem 4rem 5rem;display:flex;flex-direction:column;justify-content:center; }
+  .contact-right h2 { font-family:'Cormorant Garamond',serif;font-size:2rem;font-weight:400;color:var(--dark);margin-bottom:0.5rem; }
+  .contact-right .sub { font-size:0.85rem;color:var(--muted);margin-bottom:1.5rem;line-height:1.65; }
+  .inquiry-types { display:grid;grid-template-columns:1fr 1fr;gap:0.75rem;margin-bottom:2rem; }
+  .inquiry-btn { padding:0.75rem;border:1.5px solid rgba(74,103,65,0.15);border-radius:0.6rem;background:transparent;font-family:'DM Sans',sans-serif;font-size:0.82rem;color:var(--muted);cursor:pointer;transition:all 0.2s;text-align:center; }
+  .inquiry-btn.selected,.inquiry-btn:hover { border-color:var(--sage);background:var(--sage-pale);color:var(--sage); }
+  .form { display:flex;flex-direction:column;gap:1.25rem; }
+  .form-group { display:flex;flex-direction:column;gap:0.45rem; }
+  .form-group label { font-size:0.75rem;text-transform:uppercase;letter-spacing:0.08em;font-weight:500;color:var(--muted); }
+  .form-group input,.form-group textarea { padding:0.85rem 1rem;border:1.5px solid rgba(74,103,65,0.18);border-radius:0.6rem;font-family:'DM Sans',sans-serif;font-size:0.92rem;color:var(--text);background:var(--cream);outline:none;transition:border-color 0.2s;resize:vertical; }
+  .form-group input:focus,.form-group textarea:focus { border-color:var(--sage);background:white; }
+  .form-group textarea { min-height:120px; }
+  .form-submit { background:var(--sage);color:white;border:none;padding:1rem 2rem;border-radius:3rem;font-family:'DM Sans',sans-serif;font-size:0.9rem;font-weight:500;cursor:pointer;transition:background 0.2s; }
+  .form-submit:hover { background:var(--soil); }
+  footer { background:var(--dark);padding:2.5rem 4rem;display:flex;justify-content:space-between;align-items:center;border-top:1px solid rgba(255,255,255,0.06); }
+  footer p { font-size:0.82rem;color:rgba(255,255,255,0.3); }
+  .footer-logo { font-family:'Cormorant Garamond',serif;font-size:1.1rem;color:rgba(255,255,255,0.55); }
+  @media(max-width:900px) { .contact-wrap{grid-template-columns:1fr;} .contact-left,.contact-right{padding:8rem 2rem 4rem;} nav{padding:1rem 2rem;} footer{flex-direction:column;gap:1rem;text-align:center;} }
+</style>
+</head>
+<body>
+<nav>
+  <a href="index.html" class="nav-logo">Reshma Nargund</a>
+  <ul class="nav-links">
+    <li><a href="about.html">About</a></li>
+    <li><a href="research.html">Research</a></li>
+    <li><a href="wildflower.html">Wildflower</a></li>
+    <li><a href="resources.html">Resources</a></li>
+    <li><a href="contact.html" class="active">Contact</a></li>
+  </ul>
+</nav>
+
+<div class="contact-wrap">
+  <div class="contact-left">
+    <div class="page-label">Contact</div>
+    <h1 class="page-title">Let's build something meaningful together</h1>
+    <p class="page-sub">Whether you're interested in research collaboration, a Hidden Axes consultancy engagement, a Wildflower curriculum partnership, a speaking invitation, or just a conversation — I'd love to hear from you.</p>
+    <div class="contact-methods">
+      <a href="mailto:reshma.nargund@gmail.com" class="method">
+        <div class="method-icon">
+          <svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><polyline points="2,4 12,13 22,4"/></svg>
+        </div>
+        <div>
+          <div class="method-label">Email</div>
+          <div class="method-value">reshma.nargund@gmail.com</div>
+        </div>
+      </a>
+      <a href="https://www.linkedin.com/in/reshma-nargund" target="_blank" class="method">
+        <div class="method-icon">
+          <svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+        </div>
+        <div>
+          <div class="method-label">LinkedIn</div>
+          <div class="method-value">linkedin.com/in/reshma-nargund</div>
+        </div>
+      </a>
+      <a href="https://www.youtube.com/watch?v=Wr1YuMnXkes" target="_blank" class="method">
+        <div class="method-icon">
+          <svg viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg>
+        </div>
+        <div>
+          <div class="method-label">Dissertation Video Abstract</div>
+          <div class="method-value">Watch on YouTube</div>
+        </div>
+      </a>
+      <div class="method" style="cursor:default;">
+        <div class="method-icon">
+          <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        </div>
+        <div>
+          <div class="method-label">Based in</div>
+          <div class="method-value">Durham, North Carolina</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="contact-right">
+    <h2>Send a message</h2>
+    <p class="sub">Select the type of inquiry and I'll do my best to respond within a few days.</p>
+    <div class="inquiry-types">
+      <button class="inquiry-btn selected">Research collaboration</button>
+      <button class="inquiry-btn">Hidden Axes consultancy</button>
+      <button class="inquiry-btn">Wildflower partnership</button>
+      <button class="inquiry-btn">Speaking / media</button>
+    </div>
+    <form class="form">
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;">
+        <div class="form-group">
+          <label>First Name</label>
+          <input type="text" placeholder="Jane">
+        </div>
+        <div class="form-group">
+          <label>Last Name</label>
+          <input type="text" placeholder="Smith">
+        </div>
+      </div>
+      <div class="form-group">
+        <label>Email</label>
+        <input type="email" placeholder="jane@example.com">
+      </div>
+      <div class="form-group">
+        <label>Organization (optional)</label>
+        <input type="text" placeholder="University / School / Organization">
+      </div>
+      <div class="form-group">
+        <label>Message</label>
+        <textarea placeholder="Tell me about your project, question, or idea..."></textarea>
+      </div>
+      <button type="button" class="form-submit">Send Message</button>
+    </form>
+  </div>
+</div>
+
+<footer>
+  <span class="footer-logo">Reshma Nargund</span>
+  <p>© 2026 · Wildflower Data & Learning · Hidden Axes · Duke University</p>
+</footer>
+
+<script>
+  document.querySelectorAll('.inquiry-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.inquiry-btn').forEach(b => b.classList.remove('selected'));
+      btn.classList.add('selected');
+    });
+  });
+</script>
+</body>
+</html>

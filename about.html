@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About — Reshma Nargund</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root { --sage:#4a6741;--sage-light:#7a9e76;--sage-pale:#e8f0e6;--soil:#6b4f3a;--cream:#f7f4ee;--dark:#1e2419;--text:#2d3328;--muted:#6b7560; }
+  * { margin:0;padding:0;box-sizing:border-box; }
+  body { font-family:'DM Sans',sans-serif;background:var(--cream);color:var(--text); }
+  nav { position:fixed;top:0;width:100%;z-index:100;padding:1.25rem 4rem;display:flex;justify-content:space-between;align-items:center;background:rgba(247,244,238,0.92);backdrop-filter:blur(8px);border-bottom:1px solid rgba(74,103,65,0.12); }
+  .nav-logo { font-family:'Cormorant Garamond',serif;font-size:1.2rem;font-weight:500;color:var(--sage);text-decoration:none; }
+  .nav-links { display:flex;gap:2.5rem;list-style:none; }
+  .nav-links a { text-decoration:none;font-size:0.85rem;color:var(--muted);letter-spacing:0.05em;text-transform:uppercase;font-weight:500;transition:color 0.2s; }
+  .nav-links a:hover,.nav-links a.active { color:var(--sage); }
+  .page-hero { padding:10rem 4rem 5rem;background:white;border-bottom:1px solid rgba(74,103,65,0.1); }
+  .page-label { font-size:0.72rem;text-transform:uppercase;letter-spacing:0.12em;color:var(--sage);font-weight:500;margin-bottom:1rem; }
+  .page-title { font-family:'Cormorant Garamond',serif;font-size:3.5rem;font-weight:400;color:var(--dark);line-height:1.1;max-width:640px; }
+  .about-body { display:grid;grid-template-columns:2fr 1fr;gap:5rem;padding:5rem 4rem;align-items:start; }
+  .bio p { font-size:1rem;line-height:1.9;color:var(--muted);margin-bottom:1.5rem; }
+  .bio h3 { font-family:'Cormorant Garamond',serif;font-size:1.6rem;font-weight:500;color:var(--dark);margin:2.5rem 0 1rem; }
+  .sidebar { display:flex;flex-direction:column;gap:1.5rem; }
+  .sidebar-card { background:white;border:1px solid rgba(74,103,65,0.12);border-radius:1rem;padding:1.5rem; }
+  .sidebar-card h4 { font-size:0.72rem;text-transform:uppercase;letter-spacing:0.1em;color:var(--sage);font-weight:500;margin-bottom:1rem; }
+  .sidebar-item { padding:0.6rem 0;border-bottom:1px solid rgba(74,103,65,0.08);font-size:0.88rem;color:var(--text);line-height:1.5; }
+  .sidebar-item:last-child { border-bottom:none; }
+  .sidebar-item span { display:block;font-size:0.78rem;color:var(--muted); }
+  .award-item { padding:0.55rem 0;border-bottom:1px solid rgba(74,103,65,0.08);font-size:0.82rem;color:var(--text);line-height:1.45; }
+  .award-item:last-child { border-bottom:none; }
+  .award-item span { font-size:0.75rem;color:var(--muted); }
+  .cv-btn { display:block;text-align:center;background:var(--sage);color:white;padding:0.85rem;border-radius:0.75rem;text-decoration:none;font-size:0.88rem;font-weight:500;transition:background 0.2s; }
+  .cv-btn:hover { background:var(--soil); }
+  footer { background:var(--dark);padding:3rem 4rem;display:flex;justify-content:space-between;align-items:center; }
+  footer p { font-size:0.82rem;color:rgba(255,255,255,0.35); }
+  .footer-logo { font-family:'Cormorant Garamond',serif;font-size:1.1rem;color:rgba(255,255,255,0.6); }
+  @media(max-width:900px) { .about-body{grid-template-columns:1fr;padding:3rem 2rem;} .page-hero{padding:8rem 2rem 3rem;} nav{padding:1rem 2rem;} footer{flex-direction:column;gap:1rem;text-align:center;} }
+</style>
+</head>
+<body>
+<nav>
+  <a href="index.html" class="nav-logo">Reshma Nargund</a>
+  <ul class="nav-links">
+    <li><a href="about.html" class="active">About</a></li>
+    <li><a href="research.html">Research</a></li>
+    <li><a href="wildflower.html">Wildflower</a></li>
+    <li><a href="resources.html">Resources</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+</nav>
+
+<div class="page-hero">
+  <div class="page-label">About Me</div>
+  <h1 class="page-title">Computational environmental health scientist, educator, and public health advocate</h1>
+</div>
+
+<div class="about-body">
+  <div class="bio">
+    <p>I am Reshma Nargund, a computational environmental health scientist who completed my PhD at Duke University's Nicholas School of the Environment in June 2025, co-advised by Dr. Susan Murphy and Dr. William Pan. My research sits at the intersection of molecular epidemiology, environmental exposure science, and epigenomics — I study how environmental stressors leave lasting molecular marks on the genome.</p>
+    <p>My doctoral dissertation — <em>Uncovering Temporal Windows of Susceptibility: The Role of Temperature in Shaping Birthweight and Epigenetic Patterns During Pregnancy</em> — used high-resolution climate data integrated with genome-wide DNA methylation profiles from the SHIP cohort to identify when during pregnancy temperature exposure matters most for infant health outcomes. I applied distributed lag non-linear models (DLNM) to analyze over 800,000 CpG sites, identifying 1,291 sites significantly associated with prenatal temperature — including genes relevant to neurodevelopment, immune function, and placental biology.</p>
+
+    <h3>Teaching, mentoring & science communication</h3>
+    <p>Throughout my doctoral training, I served as a Teaching Assistant at Duke for courses including Applied Data Analysis for Environmental Social Science and Integrating Environmental Science and Policy (Lead TA, 2022). I also mentored students in data analysis and coding through Duke's Center for Computational Thinking (2024), and previously mentored middle school students in math and science through Kids Excelling in Math and Science at the University of Maryland (2016–2017).</p>
+    <p>I have presented my research at the Environmental Mutagenesis and Genomics Society (oral presentation and symposium co-chair, 2024), Duke's Cell and Molecular Biology Symposium (2023), and as an invited panelist at the American Geophysical Union. I was also co-chair of the Epigenomics Special Interest Group at EMGS (2023–2024).</p>
+
+    <h3>Wildflower Data & Learning and Hidden Axes</h3>
+    <p>In October 2025, I founded Wildflower Data & Learning LLC to translate my research expertise into accessible educational programs for K–12 and community audiences. Through Wildflower, I design and deliver evidence-based curricula in genomics, environmental health, and data science — centering students and communities historically underrepresented in these fields.</p>
+    <p>Hidden Axes is my DBA consultancy, offering data analysis, statistical modeling, and environmental health research services to clients who need rigorous, reproducible analysis — from exposure modeling to high-dimensional biological data interpretation.</p>
+
+    <h3>Background</h3>
+    <p>Before Duke, I earned a Master's in Public Policy from the University of Maryland (2017), where my capstone research examined how parental expectations influence student test scores in rural Pakistan. I hold a Bachelor's in Dental Surgery from K.L.E. Institute of Dental Sciences in Karnataka, India (2009). I have worked as a project coordinator in civic education in India, as a pharmaceutical market research analyst, and as a Spanish teacher — all of which inform my commitment to accessible, cross-cultural science communication. I hold a High Intermediate DELE certification in Spanish granted by Spain's Ministry of Education.</p>
+  </div>
+
+  <div class="sidebar">
+    <div class="sidebar-card">
+      <h4>Education</h4>
+      <div class="sidebar-item">PhD, Environmental Health (Environmental Epigenetics)<span>Duke University · 2025</span></div>
+      <div class="sidebar-item">Master's in Public Policy<span>University of Maryland, College Park · 2017</span></div>
+      <div class="sidebar-item">Bachelor's in Dental Surgery<span>K.L.E. Institute of Dental Sciences, India · 2009</span></div>
+    </div>
+    <div class="sidebar-card">
+      <h4>Research Areas</h4>
+      <div class="sidebar-item">Environmental epigenetics</div>
+      <div class="sidebar-item">Climate & environmental exposures</div>
+      <div class="sidebar-item">Molecular epidemiology</div>
+      <div class="sidebar-item">Computational genomics</div>
+      <div class="sidebar-item">Exposure modeling & DLNM</div>
+    </div>
+    <div class="sidebar-card">
+      <h4>Technical Skills</h4>
+      <div class="sidebar-item">R (advanced) · statistical modeling</div>
+      <div class="sidebar-item">Distributed Lag Non-Linear Models</div>
+      <div class="sidebar-item">Penalized GAMs · regression</div>
+      <div class="sidebar-item">Genome-wide DNA methylation (Illumina EPIC)</div>
+      <div class="sidebar-item">Git · Quarto · reproducible workflows</div>
+    </div>
+    <div class="sidebar-card">
+      <h4>Selected Awards</h4>
+      <div class="award-item">Duke Global Health Research Grant<span>$10,000 · 2024</span></div>
+      <div class="award-item">von der Heyden Global Justice & Equity Fellow<span>1-year scholarship · 2023–24</span></div>
+      <div class="award-item">Duke Global Health Doctoral Scholar<span>2-year scholarship · 2022–23</span></div>
+      <div class="award-item">EMGS Travel Grant<span>$1,000 · 2023 & 2024</span></div>
+      <div class="award-item">Bass Connections Summer Research Grant<span>$9,000 · 2019</span></div>
+    </div>
+    <a href="#" class="cv-btn">Download CV (PDF)</a>
+  </div>
+</div>
+
+<footer>
+  <span class="footer-logo">Reshma Nargund</span>
+  <p>© 2026 · Wildflower Data & Learning · Hidden Axes · Duke University</p>
+</footer>
+</body>
+</html>
