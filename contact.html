@@ -30,7 +30,7 @@
   .contact-right { background:white;padding:10rem 4rem 5rem;display:flex;flex-direction:column;justify-content:center; }
   .contact-right h2 { font-family:'Cormorant Garamond',serif;font-size:2rem;font-weight:400;color:var(--dark);margin-bottom:0.5rem; }
   .contact-right .sub { font-size:0.85rem;color:var(--muted);margin-bottom:1.5rem;line-height:1.65; }
-  .inquiry-types { display:grid;grid-template-columns:1fr 1fr;gap:0.75rem;margin-bottom:2rem; }
+  .inquiry-types { display:grid;grid-template-columns:1fr;gap:0.75rem;margin-bottom:2rem; }
   .inquiry-btn { padding:0.75rem;border:1.5px solid rgba(74,103,65,0.15);border-radius:0.6rem;background:transparent;font-family:'DM Sans',sans-serif;font-size:0.82rem;color:var(--muted);cursor:pointer;transition:all 0.2s;text-align:center; }
   .inquiry-btn.selected,.inquiry-btn:hover { border-color:var(--sage);background:var(--sage-pale);color:var(--sage); }
   .form { display:flex;flex-direction:column;gap:1.25rem; }
@@ -65,15 +65,6 @@
     <h1 class="page-title">Professional Inquiries</h1>
     <p class="page-sub">As an Environmental Epigenetics researcher and founder of Wildflower Data and Learning, I specialize in bridging the gap between high-level genomic data and community-centered science education. I am currently open to discussing postdoctoral research opportunities, science communication partnerships, and data strategy consulting.</p>
     <div class="contact-methods">
-      <a href="/cdn-cgi/l/email-protection#d9abbcaab1b4b8f7b7b8abbeacb7bd99beb4b8b0b5f7bab6b4" class="method">
-        <div class="method-icon">
-          <svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><polyline points="2,4 12,13 22,4"/></svg>
-        </div>
-        <div>
-          <div class="method-label">Email</div>
-          <div class="method-value"><span class="__cf_email__" data-cfemail="5b293e2833363a75353a293c2e353f1b3c363a323775383436">[email&#160;protected]</span></div>
-        </div>
-      </a>
       <a href="https://www.linkedin.com/in/reshma-nargund" target="_blank" class="method">
         <div class="method-icon">
           <svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
@@ -81,15 +72,6 @@
         <div>
           <div class="method-label">LinkedIn</div>
           <div class="method-value">linkedin.com/in/reshma-nargund</div>
-        </div>
-      </a>
-      <a href="https://www.youtube.com/watch?v=Wr1YuMnXkes" target="_blank" class="method">
-        <div class="method-icon">
-          <svg viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg>
-        </div>
-        <div>
-          <div class="method-label">Dissertation Video Abstract</div>
-          <div class="method-value">Watch on YouTube</div>
         </div>
       </a>
       <div class="method" style="cursor:default;">
@@ -107,7 +89,7 @@
   <div class="contact-right">
     <h2>Send a message</h2>
     <p class="sub">Select the type of inquiry and I'll do my best to respond within a few days.</p>
-    <div class="inquiry-types" style="grid-template-columns:1fr;">
+    <div class="inquiry-types">
       <button class="inquiry-btn selected">Research & Academic Collaboration</button>
       <button class="inquiry-btn">Science Communication & STEM Workshops</button>
       <button class="inquiry-btn">Data Science & Strategy Consulting</button>
@@ -142,8 +124,16 @@
 
 <footer>
   <span class="footer-logo">Reshma Nargund</span>
-  <p>© 2026 · Wildflower Data & Learning · Hidden Axes · Duke University</p>
+  <p>© 2026 · Reshma Nargund · Wildflower Data & Learning</p>
 </footer>
 
-<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
-  document.querySelec
+<script>
+  document.querySelectorAll('.inquiry-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.inquiry-btn').forEach(b => b.classList.remove('selected'));
+      btn.classList.add('selected');
+    });
+  });
+</script>
+</body>
+</html>
